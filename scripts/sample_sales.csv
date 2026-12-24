@@ -1,0 +1,7 @@
+order_id,order_date,region,customer_email,product_sku,quantity,unit_price,status
+S-1001,2026-12-01,West,asha@example.com,SKU-0001,2,120.00,completed
+S-1001,2026-12-01,West,asha@example.com,SKU-0002,1,45.50,completed
+S-1002,2026-12-02,West,ravi@example.com,SKU-0003,5,9.99,pending
+S-1003,2026-12-03,East,meera@example.com,SKU-0004,1,30.00,completed
+S-1004,03-12-2026,West,john@example.com,SKU-0005,1,15.00,completed
+S-1005,2026-12-04,West,sara@example.com,NOPE,1,15.00,completed
